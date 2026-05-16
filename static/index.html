@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wolf, Goat & Cabbage</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header>
+    <h1>🐺 Wolf, Goat &amp; Cabbage 🥬</h1>
+    <p class="subtitle">Help the farmer cross the river without anyone getting eaten!</p>
+  </header>
+
+  <main>
+    <div id="message-box" class="message-box"></div>
+
+    <div class="river-scene">
+      <!-- Left Bank -->
+      <div class="bank" id="left-bank">
+        <h2>Left Bank</h2>
+        <div class="entities" id="left-entities"></div>
+        <div class="boat-area" id="left-boat-area">
+          <div class="boat hidden" id="boat-left">⛵ BOAT</div>
+        </div>
+      </div>
+
+      <!-- River -->
+      <div class="river">
+        <div class="river-label">🌊 RIVER 🌊</div>
+      </div>
+
+      <!-- Right Bank -->
+      <div class="bank" id="right-bank">
+        <h2>Right Bank</h2>
+        <div class="entities" id="right-entities"></div>
+        <div class="boat-area" id="right-boat-area">
+          <div class="boat hidden" id="boat-right">⛵ BOAT</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Actions -->
+    <div class="actions" id="actions">
+      <h3>Carry across:</h3>
+      <div class="action-buttons">
+        <button class="carry-btn" data-carry="none">🚣 Farmer only</button>
+        <button class="carry-btn" data-carry="wolf">🐺 Wolf</button>
+        <button class="carry-btn" data-carry="goat">🐐 Goat</button>
+        <button class="carry-btn" data-carry="cabbage">🥬 Cabbage</button>
+      </div>
+    </div>
+
+    <!-- History -->
+    <div class="history-section">
+      <h3>Move History</h3>
+      <ul id="history-list"></ul>
+    </div>
+
+    <!-- Reset -->
+    <button id="reset-btn" class="reset-btn">🔄 Reset Game</button>
+  </main>
+
+  <!-- Rules Modal -->
+  <details class="rules">
+    <summary>📖 Rules</summary>
+    <ul>
+      <li>The farmer must cross the river using a small boat.</li>
+      <li>The boat can carry the farmer and <strong>at most one</strong> other item.</li>
+      <li>If left alone, the <strong>wolf will eat the goat</strong>.</li>
+      <li>If left alone, the <strong>goat will eat the cabbage</strong>.</li>
+      <li>Move all items to the <strong>right bank</strong> to win!</li>
+    </ul>
+  </details>
+
+  <script src="/static/game.js"></script>
+</body>
+</html>
